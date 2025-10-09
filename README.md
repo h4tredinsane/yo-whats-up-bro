@@ -1,1 +1,1 @@
-# yo-whats-up-bro
+script #1
